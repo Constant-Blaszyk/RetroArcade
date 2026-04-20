@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body, html { margin: 0; padding: 0; background-color: #000; overflow: hidden; height: 100%; width: 100%; }
+      #game { width: 100%; height: 100%; }
+    </style>
+  </head>
+  <body>
+    <div style="width:100%;height:100%;max-width:100%">
+      <div id="game"></div>
+    </div>
+    <script>
+      // Parse query parameters
+      const urlParams = new URLSearchParams(window.location.search);
+      const core = urlParams.get('core') || 'nes';
+      const romUrl = urlParams.get('rom') || '';
+
+      EJS_player = "#game";
+      EJS_core = core;
+      EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
+      
+      if (romUrl) {
+          EJS_gameUrl = romUrl;
+      }
+      
+      // Optional settings
+      EJS_color = "#e61b3c"; // Optional to match arcade theme
+      EJS_startOnLoaded = true;
+    </script>
+    <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
+  </body>
+</html>

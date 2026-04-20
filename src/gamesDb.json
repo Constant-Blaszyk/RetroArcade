@@ -1,0 +1,20 @@
+{
+  "nes": [
+    {
+      "id": "nes-atrainnes",
+      "label": "A-TRAIN.NES",
+      "icon": "🎮",
+      "file": "/roms/nes/a-train/A-TRAIN.NES",
+      "cover": null
+    },
+    {
+      "id": "nes-pacmanj",
+      "label": "Pac-Man (J)",
+      "icon": "🎮",
+      "file": "/roms/nes/pacman/Pac-Man (J).nes",
+      "cover": "/roms/nes/pacman/cover.png"
+    }
+  ],
+  "snes": [],
+  "gba": []
+}
